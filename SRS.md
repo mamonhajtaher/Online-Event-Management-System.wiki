@@ -1,27 +1,46 @@
 # Introduction
 In today's fast-paced world, organizing and managing events efficiently is crucial for success. Whether it's a corporate conference, a music festival, or a community gathering, the complex details involved in planning and executing events can be overwhelming without the right tools. Metallica, a music band, had difficulties in organizing their latest music concerts. This is where online event management systems step in, restructuring the way events are planned, organized, and executed. As well as reaching a wide range of audience who wants to attend the concert. 
 
-***
+
 # Functional Requirements
 1. The admin shall be able to create an account with their personal information. 
-1. 
+1. The admin shall be able to edit their profile information.
+1. The admin shall be able to create an event and state its description.
+1. The attendee shall be able to view the events and their description.
+1. The attendee shall be able to anonymously join the events created by the admin. <br>
+   1.1 The attendee shall be able to fill their information in the event form. <br>
+   1.2 The system shall provide the attendee a soft copy of the event ticket.
+1. The attendee shall be able to contact the admin for any questions related to the event.
+1. The system shall notify all users about newly added events and keep them updated.
+1. The system shall give insights to the admin about the event they created. 
 
-***
+
 # Quality Attributes
+1. All images shall have High-quality with optimized loading times for a seamless user experience. 
+1. The application shall have an intuitive navigation for easy exploration of the events and their description.
+1. The application shall ensure accessibility features for users with disabilities, such as alternative text for images and keyboard navigation.
+1. The application shall have reliable database that provides accurate and consistent data storage and retrieval, ensuring that data integrity is maintained even under high loads and concurrent access.
+1. The application shall be highly available with minimum down time mechanisms for failover and disaster recovery to ensure continuous access to data. 
+1. The application shall be compatible with existing systems and tools, allowing seamless integration with applications and data analysis tools.
+1. The application shall have robust security measures in place to protect sensitive data from unauthorized access, ensuring confidentiality integrity and availability of data.
+1. The application shall perform efficiently, with fast response time for queries and transactions.
+ 
 
 
-***
+
+
+
 
 # Constraints
-1. Development costs should be kept within a specified budget.
-1. 
+1. Event costs should be kept within a specified budget.
+1. The application is constrained by its reliance on stable internet connectivity for optimal access and functionality that might impact event operations and attendee experience.
 
-***
+
 # Actors/Roles
 * Metallica (Admin): A metal/rock band looking to advertise their concerts/events to reach a wide range of audience.
 * Audience (Attendee): Individuals that are interested in joining a certain type of events.
 
-***
+
 # Assumptions
 1. Events are created by the admins.
 1. In order for the admins to create an event, they must have an account.
