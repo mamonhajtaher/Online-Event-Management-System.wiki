@@ -8,8 +8,8 @@ In today's fast-paced world, organizing and managing events efficiently is cruci
 1. The admin shall be able to create an event and state its description.
 1. The attendee shall be able to view the events and their description.
 1. The attendee shall be able to anonymously join the events created by the admin. <br>
-   1.1 The attendee shall be able to fill their information in the event form. <br>
-   1.2 The system shall provide the attendee a soft copy of the event ticket.
+   5.1 The attendee shall be able to fill their information in the event form. <br>
+   5.2 The system shall provide the attendee a soft copy of the event ticket.
 1. The attendee shall be able to contact the admin for any questions related to the event.
 1. The system shall notify all users about newly added events and keep them updated.
 1. The system shall give insights to the admin about the event they created. 
