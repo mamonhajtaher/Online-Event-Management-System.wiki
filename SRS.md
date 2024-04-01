@@ -6,6 +6,7 @@ In today's fast-paced world, organizing and managing events efficiently is cruci
 
 # Functional Requirements
 1. The admin shall be able to create an account with their personal information. 
+1. The admin shall be able to login to the system.
 1. The admin shall be able to edit their profile information.
 1. The admin shall be able to create an event and state its description.
 1. The attendee shall be able to view the events and their description.
