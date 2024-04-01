@@ -46,3 +46,8 @@ In today's fast-paced world, organizing and managing events efficiently is cruci
 1. In order for the admins to create an event, they must have an account.
 1. Attendees join the event during the registration period stated by the admins.
 
+
+# Use-Case Diagram
+
+![use-case diagram](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/Screenshot%202024-04-01%20122242.png)
+
