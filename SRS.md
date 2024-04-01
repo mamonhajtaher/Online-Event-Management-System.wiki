@@ -88,20 +88,44 @@ In today's fast-paced world, organizing and managing events efficiently is cruci
 |Brief Description: |The system notifies all users about newly added events, and keep them updated.|
 |Primary Actors: |Users (Admins and Attendees)|
 |Secondary Actors: |None|
-|Preconditions: |1. An event must be created by an admin <br>2. The attendee must join the event.|
+|Preconditions: |1. An event must be created by an admin. <br>2. The attendee must join the event.|
 |Postconditions: |None|
 |Alternative Flows: |None|
 <br>
 
-|Use Case: ||
+|Use Case: |View Event|
 ---|---
 |ID: |4|
-|Brief Description: |The system displays a form for the admin to create an event with necessary information.|
-|Primary Actors: |Admin|
+|Brief Description: |The system displays event card with its information; event name, organizer, location, and time.|
+|Primary Actors: |Users (Admins and Attendees)|
 |Secondary Actors: |None|
-|Preconditions: |1. The admin must have an active account. <br>2. The admin must be logged in to the system.|
-|Postconditions: |1. The system displays the event to all users. <br>2. The system displays event insights to the admin.|
+|Preconditions: |1. An event must be created by an admin.|
+|Postconditions: |1. The system displays event description to all users.|
 |Alternative Flows: |None|
+<br>
+
+|Use Case: |Join Event|
+---|---
+|ID: |5|
+|Brief Description: |The system allows attendees to fill up an event form and join it.|
+|Primary Actors: |Attendee|
+|Secondary Actors: |None|
+|Preconditions: |1. An event must be created by an admin.|
+|Postconditions: |1. The system shall allow the attendee to fill up their information.|
+|Alternative Flows: |None|
+<br>
+
+|Use Case: |Provide Soft Copy Ticket|
+---|---
+|ID: |6|
+|Brief Description: |The system provides the attendee a soft copy of the event ticket.|
+|Primary Actors: |Attendee|
+|Secondary Actors: |None|
+|Preconditions: |1. An event must be created by an admin. <br>2. The attendee must be joined in the event.|
+|Postconditions: |None|
+|Alternative Flows: |None|
+
+
 
 
 
