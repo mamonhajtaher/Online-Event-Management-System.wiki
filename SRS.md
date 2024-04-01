@@ -1,5 +1,13 @@
 # Table of Content
 1. [Introduction](#Introduction)
+1. [Functional Requirements](#Functional-Requirements)
+1. [Quality Attributes](#Quality-Attributes)
+1. [Constraints](#Constraints)
+1. [Actors and Roles](#Actors-and-Roles)
+1. [Assumptions](#Assumptions)
+1. [Use Case Diagram](#Use-Case-Diagram)
+1. [Use Case Description](#Use-Case-Description)
+1. [Context Diagram](#Context-Diagram)
 
 # Introduction
 In today's fast-paced world, organizing and managing events efficiently is crucial for success. Whether it's a corporate conference, a music festival, or a community gathering, the complex details involved in planning and executing events can be overwhelming without the right tools. Metallica, a music band, had difficulties in organizing their latest music concerts. This is where online event management systems step in, restructuring the way events are planned, organized, and executed. As well as reaching a wide range of audience who wants to attend the concert. 
@@ -35,7 +43,7 @@ In today's fast-paced world, organizing and managing events efficiently is cruci
 1. The application is constrained by its reliance on stable internet connectivity for optimal access and functionality that might impact event operations and attendee experience.
 
 
-# Actors/Roles
+# Actors and Roles
 * Metallica (Admin): A metal/rock band looking to advertise their concerts/events to reach a wide range of audience.
 * Audience (Attendee): Individuals that are interested in joining a certain type of events.
 
@@ -46,11 +54,11 @@ In today's fast-paced world, organizing and managing events efficiently is cruci
 1. Attendees join the event during the registration period stated by the admins.
 
 
-# Use-Case Diagram
+# Use Case Diagram
 
 ![use-case diagram](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/useCase.png)
 
-# Use-Case Description
+# Use Case Description
 
 
 # Context Diagram
