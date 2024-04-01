@@ -18,10 +18,10 @@ In today's fast-paced world, organizing and managing events efficiently is cruci
 1. The admin shall be able to login to the system.
 1. The admin shall be able to edit their profile information.
 1. The admin shall be able to create an event and state its description.
-1. The attendee shall be able to view the events and their description.
+1. The system shall display all events and their description to all users. 
 1. The attendee shall be able to anonymously join the events created by the admin. <br>
-   5.1 The attendee shall be able to fill their information in the event form. <br>
-   5.2 The system shall provide the attendee a soft copy of the event ticket.
+   6.1 The attendee shall be able to fill their information in the event form. <br>
+   6.2 The system shall provide the attendee a soft copy of the event ticket.
 1. The attendee shall be able to contact the admin for any questions related to the event.
 1. The system shall notify all users about newly added events and keep them updated.
 1. The system shall give insights to the admin about the event they created. 
@@ -56,9 +56,53 @@ In today's fast-paced world, organizing and managing events efficiently is cruci
 
 # Use Case Diagram
 
-![use-case diagram](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/useCase.png)
+![use-case diagram](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/use%20case.png)
 
 # Use Case Description
+
+|Use Case: |Create Event|
+---|---
+|ID: |1|
+|Brief Description: |The system displays a form for the admin to create an event with necessary information.|
+|Primary Actors: |Admin|
+|Secondary Actors: |None|
+|Preconditions: |1. The admin must have an active account. <br>2. The admin must be logged in to the system.|
+|Postconditions: |1. The system displays the event to all users. <br>2. The system displays event insights to the admin.|
+|Alternative Flows: |None|
+<br>
+
+|Use Case: |Receive Insight|
+---|---
+|ID: |2|
+|Brief Description: |The system displays a dashboard screen for the admin to check the information of the created event.|
+|Primary Actors: |Admin|
+|Secondary Actors: |None|
+|Preconditions: |1. The admin must have an active account. <br>2. The admin must be logged in to the system. <br>3. The Event must be created.|
+|Postconditions: |None|
+|Alternative Flows: |None|
+<br>
+
+|Use Case: |Receive Notification|
+---|---
+|ID: |3|
+|Brief Description: |The system notifies all users about newly added events, and keep them updated.|
+|Primary Actors: |Users (Admins and Attendees)|
+|Secondary Actors: |None|
+|Preconditions: |1. An event must be created by an admin <br>2. The attendee must join the event.|
+|Postconditions: |None|
+|Alternative Flows: |None|
+<br>
+
+|Use Case: ||
+---|---
+|ID: |4|
+|Brief Description: |The system displays a form for the admin to create an event with necessary information.|
+|Primary Actors: |Admin|
+|Secondary Actors: |None|
+|Preconditions: |1. The admin must have an active account. <br>2. The admin must be logged in to the system.|
+|Postconditions: |1. The system displays the event to all users. <br>2. The system displays event insights to the admin.|
+|Alternative Flows: |None|
+
 
 
 # Context Diagram
