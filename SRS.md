@@ -130,5 +130,5 @@ In today's fast-paced world, organizing and managing events efficiently is cruci
 
 
 # Context Diagram
-![context diagram](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/context.png)
+![context diagram](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/context%20diagram.png)
 
