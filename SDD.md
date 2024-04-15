@@ -12,11 +12,22 @@
 
 # System Architecture
 * **Overview**
+* **Components**
+* **Interactions**
 
 # Design Patterns and Principles
+* **Design Patterns**
+* **Principles**
 
 # Data Design
+* **Entity Relation Diagram**
+* **Data Flow Diagram**
 
 # User Interface Design
+* **Wireframes**
+* **Navigation**
+* **UI Components**
 
 # Dependencies
+* **External Libraries**
+* **Services**
