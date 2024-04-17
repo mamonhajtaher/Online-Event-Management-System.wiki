@@ -7,8 +7,11 @@
 1. [Dependencies](#Dependencies)
 
 # Introduction
-* **Purpose**
-* **Scope**
+### Purpose
+This software design document describes the architecture and the design of the application, "EventHub"; including all the application's pages and navigation between them. 
+### Scope
+
+
 
 # System Architecture
 * **Overview**
@@ -21,6 +24,8 @@
 
 # Data Design
 * **Entity Relation Diagram**
+
+![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/er%20diagram.png)
 * **Data Flow Diagram**
 
 # User Interface Design
