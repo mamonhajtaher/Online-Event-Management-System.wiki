@@ -10,7 +10,7 @@
 ### Purpose
 This software design document describes the architecture and the design of the application, "EventHub"; including all the application's pages and navigation between them. 
 ### Scope
-"EventHub" is an application that will help people who are seeking to explore and participate in daily events. It will provide people with all kinds of events through an easy interface.  
+"EventHub" is an application that is designed to facilitate planning, execution, and monitoring of events entirely online. Its scope includes a wide range of 
 
 
 
