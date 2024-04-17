@@ -57,7 +57,7 @@ In today's fast-paced world, organizing and managing events efficiently is cruci
 
 # Use Case Diagram
 
-![use-case diagram](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/use%20case.png)
+![use-case diagram](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/use%20case%20diagram.png)
 
 # Use Case Description
 
