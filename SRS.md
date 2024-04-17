@@ -25,6 +25,7 @@ In today's fast-paced world, organizing and managing events efficiently is cruci
 1. The attendee shall be able to contact the admin for any questions related to the event.
 1. The system shall notify all users about newly added events and keep them updated.
 1. The system shall give insights to the admin about the event they created. 
+1. The user shall be able to search for the published events.
 
 
 # Quality Attributes
