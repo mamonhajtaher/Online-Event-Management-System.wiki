@@ -87,6 +87,7 @@ has context menu
 
 # User Interface Design
 * **Wireframes**
+
 * **Navigation**
 * **UI Components**
 
