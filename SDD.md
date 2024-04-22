@@ -15,9 +15,10 @@ This software design document describes the architecture and the design of the a
 
 
 # System Architecture
-* **Overview**
-* **Components**
-* **Interactions**
+ ### Overview
+ ### Components
+
+ ### Interactions
 
 # Design Patterns and Principles
 ### Design Patterns
