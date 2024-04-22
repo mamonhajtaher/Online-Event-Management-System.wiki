@@ -17,6 +17,7 @@ This software design document describes the architecture and the design of the a
 # System Architecture
  ### Overview
  ### Components
+![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/component%20diagram.drawio.png)
 
  ### Interactions
 
