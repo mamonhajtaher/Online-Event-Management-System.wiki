@@ -80,22 +80,25 @@ has context menu
 
 
 # Data Design
-* **Entity Relation Diagram**
+### Entity Relation Diagram
 
 ![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/er%20diagram.png)
-* **Data Flow Diagram**
+### Data Flow Diagram
 
 # User Interface Design
-* **Wireframes**
+### Wireframes
+![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/wireframe1.jpeg) ![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/wireframe2.jpeg)
 
-* **Navigation**
-* **UI Components**
+### Navigation
+### UI Components
+![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/Splash%20Screen.png) ![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/Splash%20Screen-1.png) ![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/Home%20Screen.png) ![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/Search%20Screen.png) ![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/Notification%20Screen.png) ![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/Event%20Description%20Screen.png) ![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/Join%20Event%20Screen.png) ![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/Join%20Event%20Screen-1.png) ![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/Join%20Event%20Screen-2.png) ![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/User%20Settings%20Guest%20Screen.png) ![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/Sign%20up%20Screen.png) ![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/Sign%20up%20Screen%20Info.png) ![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/Create%20Event%20Screen.png) ![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/Create%20Event%20Screen-1.png) ![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/User%20Settings%20Admin%20Screen.png)
+
 
 # Dependencies
-* **External Libraries**
+### External Libraries
 1. **React Native:** Developed by Facebook, React Native allows you to build mobile applications using JavaScript and React. It provides a way to create cross-platform apps with a single codebase, while still allowing for native performance and access to device features.
 
-* **Services**
+### Services
 1. **Firebase SDK:**
 Firebase provides a comprehensive set of tools for building mobile applications, including authentication, real-time database, cloud storage, and cloud messaging. It's particularly useful for features like user authentication, data synchronization, and push notifications.
 1. **Google Calendar API:**
