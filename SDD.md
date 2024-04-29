@@ -84,7 +84,7 @@ has context menu
 ### Entity Relation Diagram
 
 ![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/er%20diagram.png)
-### Data Flow Diagram
+
 
 # User Interface Design
 ### Wireframes
