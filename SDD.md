@@ -17,12 +17,11 @@ This software design document describes the architecture and the design of the a
 # System Architecture
  ### Overview
 In this application, the layered architecture pattern is used by dividing the whole system into subsystems. The presentation subsystem, the business logic subsystem, and the integration subsystem. The presentation subsystem contains the UI in general; either the Admin or the Attendee UI and their views, as well as the controllers for them to communicate with other subsystems. In the business logic subsystem, all the authentication and authorization of the admins is implemented. Never forget the integration subsystem where the various APIs are connected. Such as the calendar API, the payment gateway API, analytics and reports API, and the file storage API.   
- ### Components
 ![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/component%20diagram.drawio.png)
 
- ### Class Diagram
+### Components
 
-### Sequence Diagram
+### Interactions
 
 # Design Patterns and Principles
 ### Design Patterns
