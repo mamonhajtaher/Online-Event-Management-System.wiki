@@ -20,7 +20,9 @@ In this application, the layered architecture pattern is used by dividing the wh
  ### Components
 ![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/component%20diagram.drawio.png)
 
- ### Interactions
+ ### Class Diagram
+
+### Sequence Diagram
 
 # Design Patterns and Principles
 ### Design Patterns
