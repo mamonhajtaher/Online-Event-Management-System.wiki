@@ -85,6 +85,7 @@ has context menu
 
 # Data Design
 ### Entity Relation Diagram
+![ERD](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/er%20Diagram.png)
 
 
 
