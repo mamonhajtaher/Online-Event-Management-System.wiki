@@ -21,6 +21,7 @@ In this application, the layered architecture pattern is used by dividing the wh
 ![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/component%20diagram.drawio.png)
 
 ### Components
+![Class Diagram](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/eventHub%20classDiagram.png)
 
 ### Interactions
 
