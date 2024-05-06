@@ -24,6 +24,7 @@ In this application, the layered architecture pattern is used by dividing the wh
 ![Class Diagram](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/eventHub%20classDiagram.png)
 
 ### Interactions
+![SSD](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/SSD.jpg)
 
 # Design Patterns and Principles
 ### Design Patterns
