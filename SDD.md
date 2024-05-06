@@ -24,6 +24,10 @@ In this application, the layered architecture pattern is used by dividing the wh
 ![Class Diagram](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/eventHub%20classDiagram.png)
 
 ### Interactions
+**The admin signs in with their email and password, and the system displays if the sign up is successful (Sign In use case).**
+**The admin shall then be able to create an event with its information and publish it to all users, and the system displays event card for the user to join (Create Event use case).**
+**The attendee shall be able to join the event displayed in the home screen by inserting their personal information. Then the system displays the ticket information (Join Event use case).**
+<br><br>
 ![SSD](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/SSD.jpg)
 
 # Design Patterns and Principles
