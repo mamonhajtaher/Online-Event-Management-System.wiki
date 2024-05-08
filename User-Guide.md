@@ -33,7 +33,7 @@
 
 # Troubleshooting and FAQs
 ### Common issues and solutions
-// Brainstorming  
+// Brainstorming  (Admin can't join an event).
 ### Frequently asked questions and answers
 // Brainstorming  
 
