@@ -14,9 +14,12 @@
 ### Purpose of the User
 ### Target Audience and Prerequisites
 
+
 # User Interface Overview
 ### Description of the main interface elements
+// Theme
 ### Explanation of menus, buttons, icons, and other interactive components
+// Theme
 
 # Features and Functionality
 ### Detailed explanations of each major feature
@@ -24,11 +27,15 @@
 
 # Data Input and Output
 ### Explanation of data input methods
+// Forms (Join Event, Sign In, Create event)
 ### Details on exporting or saving data
+// Tickets
 
 # Troubleshooting and FAQs
 ### Common issues and solutions
+// Brainstorming  
 ### Frequently asked questions and answers
+// Brainstorming  
 
 # Tips and Best Practices
 ### Suggestions for efficient use of the software
@@ -36,6 +43,7 @@
 
 # User Permissions and Security
 ### Information on user roles and permissions
+// Admin and Attendee
 ### Guidance on security features and settings
 
 # Support and Contact Information
