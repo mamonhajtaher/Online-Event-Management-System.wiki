@@ -28,7 +28,9 @@ TBD
 // Theme
 
 # Features and Functionality
-### How to Create and Event?
+### How to Create an Event?
+1. 
+### How to Join an Event? 
 
 # Data Input and Output
 ### Explanation of data input methods
