@@ -71,7 +71,7 @@ In today's fast-paced world, organizing and managing events efficiently is cruci
 |Secondary Actors: |None|
 |Preconditions: |1. The admin must have an active account. <br>2. The admin must be logged in to the system.|
 |Postconditions: |1. The system displays the event to all users. <br>2. The system displays event insights to the admin.|
-|Alternative Flows: |None|
+|Alternative Flows: |The attendee can create an event by signing up and becoming an admin.|
 <br>
 
 |Use Case: |Receive Insight|
