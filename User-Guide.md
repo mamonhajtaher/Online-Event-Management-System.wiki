@@ -29,8 +29,27 @@ TBD
 
 # Features and Functionality
 ### How to Create an Event?
-1. 
+**Prerequisites**
+1. The admin must have an active account.
+1. The admin must be logged in to the system.
+
+**Steps**
+1. Navigate to the user settings screen.
+1. Click the "Create an Event" button.
+1. Fill up the form; including event name, location, date and time, description, and ticket type, and click the "Create Event" button.
+
 ### How to Join an Event? 
+**Perquisites**
+1. Only attendees can join events.
+1. The event must be created by the admin.
+
+**Steps**
+1. Navigate to the Home screen.
+1. Choose and click the event card you're interested in.
+1. Click the "Join Event" button.
+1. Fill up the registration form; including full name, SSN, and choosing ticket type, and click Continue.
+1. Complete the payment process.
+1. A confirmation page will appear, where you can save or take a screenshot of your ticket (optional).
 
 # Data Input and Output
 ### Explanation of data input methods
