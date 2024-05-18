@@ -18,6 +18,7 @@ In today's fast-paced world, organizing and managing events efficiently is cruci
 1. The admin shall be able to login to the system.
 1. The admin shall be able to edit their profile information.
 1. The admin shall be able to create an event and state its description.
+1. the admin shall be able to delete an event.
 1. The system shall display all events and their description to all users. 
 1. The attendee shall be able to anonymously join the events created by the admin. <br>
    6.1 The attendee shall be able to fill their information in the event form. <br>
