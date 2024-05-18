@@ -21,7 +21,7 @@ TBD
 
 # User Interface Overview
 ### Description of the main interface elements
-![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/main%20interface%20admin.png)
+![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/main%20interface%20Admin.png)
 
 ![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/main%20interface%20attendee.png)
 ### Explanation of menus, buttons, icons, and other interactive components
