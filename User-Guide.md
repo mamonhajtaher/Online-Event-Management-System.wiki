@@ -11,9 +11,13 @@
 
 # Introduction
 ### Overview of the Software
-### Purpose of the User
-### Target Audience and Prerequisites
+Welcome to EventHub, a comprehensive platform designed to streamline and enhance your event planning and execution process. This system offers a wide range of features to manage every aspect of your event, from initial admin setup and registration to event creation, attendee engagement, and post-event insights. With EventHub's user-friendly interface, you can effortlessly create and customize events, manage online registrations and ticketing, and track attendance statistics. Whether you're organizing a small workshop or a large events, EventHub provides the services needed to ensure events' success.
 
+### Purpose of the User Guide
+The purpose of this user guide is to provide a clear guide for utilizing EventHub effectively. It is designed to help users navigate the platform, understand its features, and maximize its potential for creating and joining events. This guide will offer step-by-step instructions, frequently asked questions and troubleshooting tips to ensure a smooth and efficient user experience. 
+
+### Target Audience and Prerequisites
+TBD
 
 # User Interface Overview
 ### Description of the main interface elements
@@ -39,7 +43,7 @@
 
 # Tips and Best Practices
 ### Suggestions for efficient use of the software
-### Best practices to enhance user experience
+### Best practices to enhance user experience .... could be deleted
 
 # User Permissions and Security
 ### Information on user roles and permissions
