@@ -59,13 +59,13 @@ TBD
 
 # Troubleshooting and FAQs
 ### Common issues and solutions
-**Admins can't join an event.**
+**Admins can't join an event**<br>
 The most common issue in EventHub is that admins can't join events. Admins can only create events and view their insights. To solve this issue, admins should sign out of their accounts, which will navigate them to the welcome screen, where they can continue as guests and join events.
 
 ### Frequently asked questions and answers
-1. Can I pay with cash to be able to join a certain event?
+1. Can I pay with cash to be able to join a certain event?<br>
 Answer: No, the application only provides online payment.
-2. As an admin, can I edit the event description after posting it?
+2. As an admin, can I edit the event description after posting it?<br>
 Answer: No, the best way to deal with errors in descriptions is to delete the event and re-posting it again.
 
 # Tips and Best Practices
