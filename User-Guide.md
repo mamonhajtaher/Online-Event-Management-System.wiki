@@ -48,8 +48,16 @@ This user guide is intended to admins, who create events, and to attendees who j
 
 **Steps**
 1. Navigate to the user settings screen.
+
+![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/1.png)
+
 1. Click the "Create an Event" button.
+
+![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/2.png)
+
 1. Fill up the form; including event name, location, date and time, description, and ticket type, and click the "Create Event" button.
+
+![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/3.png)
 
 ### How to Join an Event? 
 **Perquisites**
@@ -58,11 +66,28 @@ This user guide is intended to admins, who create events, and to attendees who j
 
 **Steps**
 1. Navigate to the Home screen.
+
+![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/4.png)
+
 1. Choose and click the event card you're interested in.
+
+![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/5.png)
+
 1. Click the "Join Event" button.
+
+![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/6.png)
+
 1. Fill up the registration form; including full name, SSN, and choosing ticket type, and click Continue.
+
+![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/7.png)
+
 1. Complete the payment process.
+
+![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/8.png)
+
 1. A confirmation page will appear, where you can save or take a screenshot of your ticket (optional).
+
+![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/9.png)
 
 # Data Input and Output
 ### Explanation of data input methods
