@@ -5,9 +5,8 @@
 1. [Data Input and Output](#Data-Input-and-Output)
 1. [Troubleshooting and FAQs](#Troubleshooting-and-FAQs)
 1. [Tips and Best Practices](#Tips-and-Best-Practices)
-1. [User Permission and Security](#User-Permission-and-Security)
 1. [Support and Contact Information](#Support-and-Contact-Information)
-1. [Glossary](#Glossary)
+
 
 # Introduction
 ### Overview of the Software
@@ -17,7 +16,7 @@ Welcome to EventHub, a comprehensive platform designed to streamline and enhance
 The purpose of this user guide is to provide a clear guide for utilizing EventHub effectively. It is designed to help users navigate the platform, understand its features, and maximize its potential for creating and joining events. This guide will offer step-by-step instructions, frequently asked questions, and troubleshooting tips to ensure a smooth and efficient user experience. 
 
 ### Target Audience and Prerequisites
-TBD
+This user guide is intended to admins, who create events, and to attendees who join those events.
 
 # User Interface Overview
 ### Description of the main interface elements
@@ -25,7 +24,21 @@ TBD
 
 ![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/main%20interface%20attendee.png)
 ### Explanation of menus, buttons, icons, and other interactive components
-// Theme
+
+|Component| Description|
+---|---
+|Event Card| Short summary of an event created by an admin
+|Insights Button| Allows admins to navigate to insights screens, which consists of events they created
+|Event Insights Screen| Shows insights about uploaded events to admins
+|Insights Graph| A bar chart that shows the insights of the event
+|Delete Event Button| Allows admins to delete an event they created
+|Home Button| Allows attendees to explore uploaded events created by admins
+|Event description Screen| Shows the description of the event to attendees
+|Join Event Button| Allows attendees to join an event
+|Search Button| Navigates all users to the search screen
+|Notification Button| Navigates all users to the notifications screen
+|User Settings| Navigates users to their own settings screen (admin settings screen or attendee settings screen)
+
 
 # Features and Functionality
 ### How to Create an Event?
@@ -62,6 +75,8 @@ TBD
 ### Details on exporting or saving data
 After an attendee joins and pays for the event, they will be navigated to the ticket information screen that includes the barcode for the ticket. They can also export the tickets as photos (.jpeg) and share it with other attendees. 
 
+![Ticket info screen](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/Join%20Event%20Screen-2.png)
+
 # Troubleshooting and FAQs
 ### Common issues and solutions
 **Admins can't join an event**<br>
@@ -75,13 +90,12 @@ Answer: No, the best way to deal with errors in descriptions is to delete the ev
 
 # Tips and Best Practices
 ### Suggestions for efficient use of the software
-### Best practices to enhance user experience .... could be deleted
-
-# User Permissions and Security
-### Information on user roles and permissions
-// Admin and Attendee
-### Guidance on security features and settings
+1. In order to be up to date and don't miss any event, it is most advised to turn on the notification settings on your phone, and check the notification for daily uploaded events.
+1. Events can be filtered by navigating to the Search Screen and searching for a specific name, time, date, or location. 
 
 # Support and Contact Information
 ### Contact details for customer support
-### Links to online resources, forums, or community support
+If you encounter any difficulties or have questions while using our product, our customer support team is here to help. Please reach out to us via one of the following methods:
+* Email:  support@eventhub.com
+* Phone:  (06) 505 6969
+* Website:  www.eventhub.com/support
