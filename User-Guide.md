@@ -53,7 +53,9 @@ TBD
 
 # Data Input and Output
 ### Explanation of data input methods
-// Forms (Join Event, Sign In, Create event)
+|Screens|Inputs|Outputs|
+---|---|---
+|Sign Up| * Email<br> * Password<br> * First Name<br> * SSN<br> * Phone Number<br> * Bio|kdfjh
 ### Details on exporting or saving data
 // Tickets
 
