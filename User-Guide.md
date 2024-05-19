@@ -53,11 +53,14 @@ TBD
 
 # Data Input and Output
 ### Explanation of data input methods
-|Screens|Inputs|Outputs|
+|Screens| Inputs| Outputs|
 ---|---|---
-|Sign Up| * Email<br> * Password<br> * First Name<br> * SSN<br> * Phone Number<br> * Bio|kdfjh
+|Sign Up| Email<br>Password<br>First Name<br>SSN<br>Phone Number<br>Bio| Sign Up Confirmation<br> Navigate to Insight Screen
+|Join Event| Full Name<br>SSN<br>Ticket type| Payment Gateway<br> Ticket Information
+|Create Event| Event Name<br>Event Location<br>Date<br>From/To Time<br>Event Description<br>Ticket type + Price| Navigate to Insight Screen|
+
 ### Details on exporting or saving data
-// Tickets
+After an attendee joins and pays for the event, they will be navigated to the ticket information screen that includes the barcode for the ticket. They can also export the tickets as photos (.jpeg) and share it with other attendees. 
 
 # Troubleshooting and FAQs
 ### Common issues and solutions
