@@ -51,15 +51,15 @@ This user guide is intended to admins, who create events, and to attendees who j
 **Steps**
 1. Navigate to the user settings screen.
 
-![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/1.png)
+![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/a1.png)
 
 2. Click the "Create an Event" button.
 
-![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/2.png)
+![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/a2.png)
 
 3. Fill up the form; including event name, location, date and time, description, and ticket type, and click the "Create Event" button.
 
-![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/3.png)
+![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/a3.png)
 
 ## How to Join an Event?
 **Perquisites**
