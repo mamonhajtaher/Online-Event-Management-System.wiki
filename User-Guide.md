@@ -69,27 +69,27 @@ This user guide is intended to admins, who create events, and to attendees who j
 **Steps**
 1. Navigate to the Home screen.
 
-![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/4.png)
+![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/a4.png)
 
 2. Choose and click the event card you're interested in.
 
-![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/5.png)
+![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/a5.png)
 
 3. Click the "Join Event" button.
 
-![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/6.png)
+![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/a6.png)
 
 4. Fill up the registration form; including full name, SSN, and choosing ticket type, and click Continue.
 
-![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/7.png)
+![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/a7.png)
 
 5. Complete the payment process.
 
-![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/8.png)
+![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/a8.png)
 
 6. A confirmation page will appear, where you can save or take a screenshot of your ticket (optional).
 
-![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/9.png)
+![](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/a9.png)
 
 # Data Input and Output
 ## Details on exporting or saving data
