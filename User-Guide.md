@@ -100,7 +100,7 @@ This user guide is intended to admins, who create events, and to attendees who j
 ### Details on exporting or saving data
 After an attendee joins and pays for the event, they will be navigated to the ticket information screen that includes the barcode for the ticket. They can also export the tickets as photos (.jpeg) and share it with other attendees. 
 
-![Ticket info screen](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/Join%20Event%20Screen-2.png)
+![Ticket info screen](https://github.com/mamonhajtaher/Online-Event-Management-System/blob/main/i.png)
 
 # Troubleshooting and FAQs
 ### Common issues and solutions
